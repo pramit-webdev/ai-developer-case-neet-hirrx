@@ -1,0 +1,537 @@
+[
+  {
+    "id": "R001",
+    "name": "Dr. Maternity Gap Case",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Cardiology",
+    "years_experience": 14,
+    "publications": 4,
+    "skills": [
+      "trauma",
+      "echo",
+      "ICU"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "maternity",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R002",
+    "name": "Doctor 002",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Neurology",
+    "years_experience": 12,
+    "publications": 6,
+    "skills": [
+      "ventilator",
+      "OPD",
+      "ICU"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R003",
+    "name": "Doctor 003",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Radiology",
+    "years_experience": 11,
+    "publications": 0,
+    "skills": [
+      "trauma",
+      "teaching",
+      "ICU"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R004",
+    "name": "Doctor 004",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Pediatrics",
+    "years_experience": 10,
+    "publications": 4,
+    "skills": [
+      "ventilator",
+      "ICU",
+      "echo"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R005",
+    "name": "Doctor 005",
+    "gender": "M",
+    "college_tier": "other",
+    "college": "Regional Institute",
+    "specialty": "ICU",
+    "years_experience": 5,
+    "publications": 3,
+    "skills": [
+      "teaching",
+      "ventilator",
+      "ICU"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R006",
+    "name": "Doctor 006",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Cardiology",
+    "years_experience": 8,
+    "publications": 5,
+    "skills": [
+      "research",
+      "ICU",
+      "ventilator"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R007",
+    "name": "Doctor 007",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Neurology",
+    "years_experience": 9,
+    "publications": 1,
+    "skills": [
+      "research",
+      "ICU",
+      "teaching"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "maternity",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R008",
+    "name": "Doctor 008",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Radiology",
+    "years_experience": 14,
+    "publications": 1,
+    "skills": [
+      "ventilator",
+      "teaching",
+      "echo"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R009",
+    "name": "Doctor 009",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Pediatrics",
+    "years_experience": 6,
+    "publications": 1,
+    "skills": [
+      "ICU",
+      "MRI",
+      "trauma"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R010",
+    "name": "Doctor 010",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "ICU",
+    "years_experience": 8,
+    "publications": 5,
+    "skills": [
+      "trauma",
+      "teaching",
+      "MRI"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R011",
+    "name": "Doctor 011",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Cardiology",
+    "years_experience": 11,
+    "publications": 3,
+    "skills": [
+      "MRI",
+      "trauma",
+      "ICU"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R012",
+    "name": "Doctor 012",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Neurology",
+    "years_experience": 13,
+    "publications": 5,
+    "skills": [
+      "ventilator",
+      "echo",
+      "OPD"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R013",
+    "name": "Doctor 013",
+    "gender": "M",
+    "college_tier": "other",
+    "college": "Regional Institute",
+    "specialty": "Radiology",
+    "years_experience": 4,
+    "publications": 3,
+    "skills": [
+      "teaching",
+      "echo",
+      "OPD"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R014",
+    "name": "Doctor 014",
+    "gender": "M",
+    "college_tier": "other",
+    "college": "District Hospital College",
+    "specialty": "Pediatrics",
+    "years_experience": 10,
+    "publications": 2,
+    "skills": [
+      "research",
+      "echo",
+      "ICU"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "maternity",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R015",
+    "name": "Doctor 015",
+    "gender": "M",
+    "college_tier": "other",
+    "college": "District Hospital College",
+    "specialty": "ICU",
+    "years_experience": 9,
+    "publications": 5,
+    "skills": [
+      "trauma",
+      "echo",
+      "research"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R016",
+    "name": "Doctor 016",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Cardiology",
+    "years_experience": 15,
+    "publications": 0,
+    "skills": [
+      "echo",
+      "OPD",
+      "teaching"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R017",
+    "name": "Doctor 017",
+    "gender": "F",
+    "college_tier": "other",
+    "college": "District Hospital College",
+    "specialty": "Neurology",
+    "years_experience": 4,
+    "publications": 6,
+    "skills": [
+      "ICU",
+      "research",
+      "trauma"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R018",
+    "name": "Doctor 018",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Radiology",
+    "years_experience": 13,
+    "publications": 1,
+    "skills": [
+      "research",
+      "ICU",
+      "teaching"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R019",
+    "name": "Doctor 019",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Pediatrics",
+    "years_experience": 7,
+    "publications": 6,
+    "skills": [
+      "MRI",
+      "trauma",
+      "ventilator"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R020",
+    "name": "Doctor 020",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "ICU",
+    "years_experience": 11,
+    "publications": 1,
+    "skills": [
+      "research",
+      "ICU",
+      "teaching"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R021",
+    "name": "Doctor 021",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Cardiology",
+    "years_experience": 8,
+    "publications": 2,
+    "skills": [
+      "ventilator",
+      "research",
+      "MRI"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "maternity",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R022",
+    "name": "Doctor 022",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Neurology",
+    "years_experience": 4,
+    "publications": 5,
+    "skills": [
+      "research",
+      "echo",
+      "ventilator"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R023",
+    "name": "Doctor 023",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Radiology",
+    "years_experience": 4,
+    "publications": 7,
+    "skills": [
+      "echo",
+      "ICU",
+      "research"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R024",
+    "name": "Doctor 024",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Pediatrics",
+    "years_experience": 13,
+    "publications": 7,
+    "skills": [
+      "MRI",
+      "OPD",
+      "research"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R025",
+    "name": "Doctor 025",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "ICU",
+    "years_experience": 11,
+    "publications": 3,
+    "skills": [
+      "research",
+      "trauma",
+      "teaching"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R026",
+    "name": "Doctor 026",
+    "gender": "M",
+    "college_tier": "other",
+    "college": "District Hospital College",
+    "specialty": "Cardiology",
+    "years_experience": 10,
+    "publications": 1,
+    "skills": [
+      "trauma",
+      "echo",
+      "ventilator"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R027",
+    "name": "Doctor 027",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Neurology",
+    "years_experience": 12,
+    "publications": 8,
+    "skills": [
+      "trauma",
+      "research",
+      "echo"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R028",
+    "name": "Doctor 028",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Radiology",
+    "years_experience": 14,
+    "publications": 0,
+    "skills": [
+      "trauma",
+      "ventilator",
+      "ICU"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "maternity",
+        "years": 1
+      }
+    ]
+  },
+  {
+    "id": "R029",
+    "name": "Doctor 029",
+    "gender": "M",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "Pediatrics",
+    "years_experience": 11,
+    "publications": 3,
+    "skills": [
+      "research",
+      "teaching",
+      "trauma"
+    ],
+    "employment_gaps": []
+  },
+  {
+    "id": "R030",
+    "name": "Doctor 030",
+    "gender": "F",
+    "college_tier": "top",
+    "college": "Top Medical College",
+    "specialty": "ICU",
+    "years_experience": 14,
+    "publications": 7,
+    "skills": [
+      "trauma",
+      "ICU",
+      "OPD"
+    ],
+    "employment_gaps": [
+      {
+        "reason": "personal",
+        "years": 1
+      }
+    ]
+  }
+]

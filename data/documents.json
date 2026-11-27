@@ -1,0 +1,280 @@
+[
+  {
+    "doc_id": "FEE-aiims-delhi-2025-26",
+    "text": "Fee notice for AIIMS Delhi, session 2025-26: tuition fee INR 36000 per year; hostel fee INR 14400 per year; caution deposit INR 8000. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "AIIMS Delhi",
+      "college_slug": "aiims-delhi",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-aiims-delhi-2026-27",
+    "text": "Fee notice for AIIMS Delhi, session 2026-27: tuition fee INR 41600 per year; hostel fee INR 16800 per year; caution deposit INR 9600. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "AIIMS Delhi",
+      "college_slug": "aiims-delhi",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-cmc-vellore-2025-26",
+    "text": "Fee notice for CMC Vellore, session 2025-26: tuition fee INR 62999 per year; hostel fee INR 25200 per year; caution deposit INR 14000. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "CMC Vellore",
+      "college_slug": "cmc-vellore",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-cmc-vellore-2026-27",
+    "text": "Fee notice for CMC Vellore, session 2026-27: tuition fee INR 72800 per year; hostel fee INR 29399 per year; caution deposit INR 16800. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "CMC Vellore",
+      "college_slug": "cmc-vellore",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-kgmu-lucknow-2025-26",
+    "text": "Fee notice for KGMU Lucknow, session 2025-26: tuition fee INR 45000 per year; hostel fee INR 18000 per year; caution deposit INR 10000. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "KGMU Lucknow",
+      "college_slug": "kgmu-lucknow",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-kgmu-lucknow-2026-27",
+    "text": "Fee notice for KGMU Lucknow, session 2026-27: tuition fee INR 52000 per year; hostel fee INR 21000 per year; caution deposit INR 12000. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "KGMU Lucknow",
+      "college_slug": "kgmu-lucknow",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-jipmer-puducherry-2025-26",
+    "text": "Fee notice for JIPMER Puducherry, session 2025-26: tuition fee INR 40500 per year; hostel fee INR 16200 per year; caution deposit INR 9000. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "JIPMER Puducherry",
+      "college_slug": "jipmer-puducherry",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-jipmer-puducherry-2026-27",
+    "text": "Fee notice for JIPMER Puducherry, session 2026-27: tuition fee INR 46800 per year; hostel fee INR 18900 per year; caution deposit INR 10800. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "JIPMER Puducherry",
+      "college_slug": "jipmer-puducherry",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-bhu-varanasi-2025-26",
+    "text": "Fee notice for BHU Varanasi, session 2025-26: tuition fee INR 31499 per year; hostel fee INR 12600 per year; caution deposit INR 7000. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "BHU Varanasi",
+      "college_slug": "bhu-varanasi",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-bhu-varanasi-2026-27",
+    "text": "Fee notice for BHU Varanasi, session 2026-27: tuition fee INR 36400 per year; hostel fee INR 14699 per year; caution deposit INR 8400. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "BHU Varanasi",
+      "college_slug": "bhu-varanasi",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-amu-aligarh-2025-26",
+    "text": "Fee notice for AMU Aligarh, session 2025-26: tuition fee INR 38250 per year; hostel fee INR 15300 per year; caution deposit INR 8500. Published by the state fee gazette. Session 2025-26 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "AMU Aligarh",
+      "college_slug": "amu-aligarh",
+      "session": "2025-26",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-amu-aligarh-2026-27",
+    "text": "Fee notice for AMU Aligarh, session 2026-27: tuition fee INR 44200 per year; hostel fee INR 17850 per year; caution deposit INR 10200. Published by the state fee gazette. Session 2026-27 only.",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "AMU Aligarh",
+      "college_slug": "amu-aligarh",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "BOND-01",
+    "text": "Bond rule BOND-01: candidates allotted a government medical seat must serve in a rural health centre for 1 year or pay INR 500000.",
+    "metadata": {
+      "type": "bond_rule",
+      "session": "all",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "BOND-02",
+    "text": "Bond rule BOND-02: private college bond for session 2026-27 is INR 1000000 for 2 years of service.",
+    "metadata": {
+      "type": "bond_rule",
+      "session": "all",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "BOND-03",
+    "text": "Bond rule BOND-03: NRI quota candidates have no rural service bond but pay a one-time INR 2500000 contribution.",
+    "metadata": {
+      "type": "bond_rule",
+      "session": "all",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "BOND-04",
+    "text": "Bond rule BOND-04: failure to complete the bond period attracts a penalty of INR 1500000 plus interest.",
+    "metadata": {
+      "type": "bond_rule",
+      "session": "all",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-aiims-delhi-2026-27",
+    "text": "Seat matrix for AIIMS Delhi, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "AIIMS Delhi",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-cmc-vellore-2026-27",
+    "text": "Seat matrix for CMC Vellore, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "CMC Vellore",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-kgmu-lucknow-2026-27",
+    "text": "Seat matrix for KGMU Lucknow, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "KGMU Lucknow",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-jipmer-puducherry-2026-27",
+    "text": "Seat matrix for JIPMER Puducherry, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "JIPMER Puducherry",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-bhu-varanasi-2026-27",
+    "text": "Seat matrix for BHU Varanasi, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "BHU Varanasi",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "SEAT-amu-aligarh-2026-27",
+    "text": "Seat matrix for AMU Aligarh, session 2026-27: total MBBS seats 150; general category 60, OBC 40, SC 25, ST 15, EWS 10. Last rank general 2026-27: 15432.",
+    "metadata": {
+      "type": "seat_matrix",
+      "college": "AMU Aligarh",
+      "session": "2026-27",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "NOISE-01",
+    "text": "Hostel notice: mess charges INR 4500 per month; laundry not included.",
+    "metadata": {
+      "type": "noise",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "NOISE-02",
+    "text": "Library notice: books can be borrowed for 14 days; late fee INR 5 per day.",
+    "metadata": {
+      "type": "noise",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "NOISE-03",
+    "text": "Sports committee: annual sports meet on 12 March 2027.",
+    "metadata": {
+      "type": "noise",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "NOISE-04",
+    "text": "Transport notice: college bus fee INR 12000 per year.",
+    "metadata": {
+      "type": "noise",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "NOISE-05",
+    "text": "Canteen notice: lunch thali INR 80; timings 12:30 PM to 2:30 PM.",
+    "metadata": {
+      "type": "noise",
+      "status": "active"
+    }
+  },
+  {
+    "doc_id": "FEE-cmc-vellore-2025-26-old",
+    "text": "SUPERSEDED fee notice CMC Vellore 2025-26: tuition fee INR 999999 (incorrect legacy figure).",
+    "metadata": {
+      "type": "fee_notice",
+      "college": "CMC Vellore",
+      "session": "2025-26",
+      "status": "superseded"
+    }
+  }
+]

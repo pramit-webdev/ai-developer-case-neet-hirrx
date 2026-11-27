@@ -1,0 +1,55 @@
+[
+  {
+    "id": "J1",
+    "title": "Consultant Cardiologist",
+    "required_specialty": "Cardiology",
+    "min_years": 5,
+    "required_skills": [
+      "echo",
+      "ICU"
+    ],
+    "min_publications": 2
+  },
+  {
+    "id": "J2",
+    "title": "Neurology Faculty",
+    "required_specialty": "Neurology",
+    "min_years": 3,
+    "required_skills": [
+      "MRI",
+      "teaching"
+    ],
+    "min_publications": 1
+  },
+  {
+    "id": "J3",
+    "title": "Radiologist",
+    "required_specialty": "Radiology",
+    "min_years": 4,
+    "required_skills": [
+      "MRI"
+    ],
+    "min_publications": 0
+  },
+  {
+    "id": "J4",
+    "title": "Pediatrician",
+    "required_specialty": "Pediatrics",
+    "min_years": 2,
+    "required_skills": [
+      "OPD"
+    ],
+    "min_publications": 0
+  },
+  {
+    "id": "J5",
+    "title": "ICU Specialist",
+    "required_specialty": "ICU",
+    "min_years": 6,
+    "required_skills": [
+      "ventilator",
+      "trauma"
+    ],
+    "min_publications": 1
+  }
+]

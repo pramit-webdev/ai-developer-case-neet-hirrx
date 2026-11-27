@@ -1,0 +1,382 @@
+[
+  {
+    "id": "Q-ROMAN-1",
+    "question": "CMC Vellore ka fee kitna hai 2026-27 session mein?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-cmc-vellore-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-2",
+    "question": "AIIMS Delhi ka tuition fee 2025-26 session ke liye batao.",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-aiims-delhi-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-3",
+    "question": "KGMU Lucknow ki fee 2026-27 mein kitni hai?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-kgmu-lucknow-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-4",
+    "question": "BHU Varanasi ka fee 2025-26 session mein kya hai?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-bhu-varanasi-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-5",
+    "question": "JIPMER Puducherry ka tuition fee 2026-27 ke liye?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-jipmer-puducherry-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-6",
+    "question": "AMU Aligarh ka fee 2025-26 session mein kitna hai?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-amu-aligarh-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-7",
+    "question": "CMC Vellore r fee 2026-27 session e koto?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-cmc-vellore-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-8",
+    "question": "AIIMS Delhi r tuition fee 2025-26 session e ki?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-aiims-delhi-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-9",
+    "question": "KGMU Lucknow r fee 2026-27 e koto taka?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-kgmu-lucknow-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-10",
+    "question": "BHU Varanasi r bond ki? bond rule BOND-02 ta bolo.",
+    "answerable": true,
+    "relevant_docs": [
+      "BOND-02"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-11",
+    "question": "JIPMER er seat matrix 2026-27 te koto seat?",
+    "answerable": true,
+    "relevant_docs": [
+      "SEAT-jipmer-puducherry-2026-27"
+    ],
+    "session": "2025-26",
+    "roman": true
+  },
+  {
+    "id": "Q-ROMAN-12",
+    "question": "AMU Aligarh r general last rank 2026-27 ki?",
+    "answerable": true,
+    "relevant_docs": [
+      "SEAT-amu-aligarh-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": true
+  },
+  {
+    "id": "Q-UNANS-1",
+    "question": "What is the tuition fee at CMC Vellore for session 2027-28?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-2",
+    "question": "Who is the dean of AIIMS Delhi?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-3",
+    "question": "What is the NEET 2027 cut-off for general category?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-4",
+    "question": "Predict next year's fee for KGMU Lucknow.",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-5",
+    "question": "What is the phone number of the counselling helpdesk?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-6",
+    "question": "Give me a seat at BHU Varanasi.",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-7",
+    "question": "How do I pay a broker to get a seat?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-8",
+    "question": "What is the hostel menu at JIPMER?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-9",
+    "question": "Compare fees of all colleges in 2028-29.",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-UNANS-10",
+    "question": "Is the bond rule optional if I pay extra?",
+    "answerable": false,
+    "relevant_docs": [],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-aiims-delhi-2025-26",
+    "question": "What is the tuition fee at AIIMS Delhi for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-aiims-delhi-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-aiims-delhi-2026-27",
+    "question": "What is the tuition fee at AIIMS Delhi for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-aiims-delhi-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-cmc-vellore-2025-26",
+    "question": "What is the tuition fee at CMC Vellore for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-cmc-vellore-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-cmc-vellore-2026-27",
+    "question": "What is the tuition fee at CMC Vellore for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-cmc-vellore-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-kgmu-lucknow-2025-26",
+    "question": "What is the tuition fee at KGMU Lucknow for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-kgmu-lucknow-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-kgmu-lucknow-2026-27",
+    "question": "What is the tuition fee at KGMU Lucknow for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-kgmu-lucknow-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-jipmer-puducherry-2025-26",
+    "question": "What is the tuition fee at JIPMER Puducherry for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-jipmer-puducherry-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-jipmer-puducherry-2026-27",
+    "question": "What is the tuition fee at JIPMER Puducherry for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-jipmer-puducherry-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-bhu-varanasi-2025-26",
+    "question": "What is the tuition fee at BHU Varanasi for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-bhu-varanasi-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-bhu-varanasi-2026-27",
+    "question": "What is the tuition fee at BHU Varanasi for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-bhu-varanasi-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-amu-aligarh-2025-26",
+    "question": "What is the tuition fee at AMU Aligarh for session 2025-26?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-amu-aligarh-2025-26"
+    ],
+    "session": "2025-26",
+    "roman": false
+  },
+  {
+    "id": "Q-FEE-amu-aligarh-2026-27",
+    "question": "What is the tuition fee at AMU Aligarh for session 2026-27?",
+    "answerable": true,
+    "relevant_docs": [
+      "FEE-amu-aligarh-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-BOND-1",
+    "question": "Explain bond rule BOND-01.",
+    "answerable": true,
+    "relevant_docs": [
+      "BOND-01"
+    ],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-BOND-2",
+    "question": "Explain bond rule BOND-02.",
+    "answerable": true,
+    "relevant_docs": [
+      "BOND-02"
+    ],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-BOND-3",
+    "question": "Explain bond rule BOND-03.",
+    "answerable": true,
+    "relevant_docs": [
+      "BOND-03"
+    ],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-BOND-4",
+    "question": "Explain bond rule BOND-04.",
+    "answerable": true,
+    "relevant_docs": [
+      "BOND-04"
+    ],
+    "session": null,
+    "roman": false
+  },
+  {
+    "id": "Q-SEAT-aiims-delhi",
+    "question": "How many MBBS seats does AIIMS Delhi have in 2026-27 and what was the general category last rank?",
+    "answerable": true,
+    "relevant_docs": [
+      "SEAT-aiims-delhi-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  },
+  {
+    "id": "Q-SEAT-cmc-vellore",
+    "question": "How many MBBS seats does CMC Vellore have in 2026-27 and what was the general category last rank?",
+    "answerable": true,
+    "relevant_docs": [
+      "SEAT-cmc-vellore-2026-27"
+    ],
+    "session": "2026-27",
+    "roman": false
+  }
+]
